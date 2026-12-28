@@ -48,27 +48,30 @@
           note: "Syllabus, Plickers Card, and Course Overview"
       assigned:
         - "[Team Composition](assignments/01-team-composition)"
+    
     - date: 2027-01-15   # Fri
       content:
-        - title: "User Inyerface"
-          note: "Bring your laptop. Please don't look it up ahead of time."
-        - "Example of the day sign-ups"
+        - title: "[Interface Experiment](assignments/02-interface-experiment)"
+          note: "Bring your laptop."
       assigned:
-        - "Inyerface reflection"
+        - "[Interface Experiment Reflection](assignments/02-interface-experiment)"
+        - "[Example of the Day Sign-ups](assignments/03-eotd)"
 
 - title: ""
   days:
     - date: 2027-01-18   # Mon
       no_class: MLK Day
+    
     - date: 2027-01-20   # Wed
       content:
-        - title: "How everyday things communicate"
-          note: "Scavenger hunt around the building. Bring your phone for photos."
-        - "Example of the day"
+        - title: "Identifying Design Language Activity"
+          note: "Bring your phone for photos."
+        - "Example of the Day"
       due:
         - read: "DOET Ch 1, The Psychopathology of Everyday Things"
-        - title: "Inyerface reflection"
+        - title: "Interface Experiment Reflection"
         - title: "Team preference survey"
+    
     - date: 2027-01-22   # Fri
       content:
         - title: "How people act, and where it goes wrong"

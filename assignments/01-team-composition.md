@@ -12,7 +12,7 @@ For this assignment, you will use the shared [Microsoft Excel Sheet](https://liv
 
 ## Submission
 
-- You only need to update the sheet with your team's info. Nothing is uploaded to Moodle.
+You only need to update the sheet with your team's info. Nothing is uploaded to Moodle.
 
 ## Grading
 

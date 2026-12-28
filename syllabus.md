@@ -33,19 +33,19 @@ Prerequisites
 
 
 
-## On this page
+## On This Page
 {:.no_toc .toc-title}
 
 * Contents
 {:toc}
 
-## Course description
+## Course Description
 
 This course explores human-computer interaction theory within the design framework of the user interface (UI). The material includes user-centered design principles, user research, prototyping and evaluation techniques, accessibility, ethical design, and the implementation of user interfaces. Human capabilities, including perception, attention, memory, motor skills, color, and errors, are discussed as the basis for design decisions.
 
 Class time is mostly hands-on. Each reading day starts with a short lecture on the key ideas and moves into an activity where you apply them. Since design is a method of communication, you will also practice explaining and defending design decisions through critiques and presentations. A team project runs throughout the semester. Your team will interview real people, design an application for them, test it with users, then build and test a working version, using the theory as you learn it. Three exams test the theory individually.
 
-## Learning goals
+## Learning Goals
 
 Upon completion of this course, a successful student will be able to:
 
@@ -58,13 +58,13 @@ Upon completion of this course, a successful student will be able to:
 6. **Analyze** interfaces for deceptive design patterns, and **critique** them in terms of a designer’s responsibility to users
 7. **Justify** design decisions with evidence from research, testing, and course concepts, and **reflect** on your own contribution to a design team
 
-## Materials and tools
+## Materials and Tools
 
-### The one book to buy
+### The One Book to Nuy
 
 Don Norman, *The Design of Everyday Things*, revised and expanded edition. This is the only book you need to purchase. We read Chapters 1 to 6 in the first three weeks.
 
-### Free readings
+### Free Readings
 
 Everything else is free. The O’Reilly books are available through the College’s O’Reilly subscription. Sign in with your College account.
 
@@ -78,7 +78,7 @@ Everything else is free. The O’Reilly books are available through the College�
 | DPAT | Harry Brignull, *Deceptive Patterns* |
 | NN/g | Nielsen Norman Group articles, including the 10 usability heuristics |
 
-The schedule on the course website lists the exact chapters and sections for each day. When a day lists two readings, the first is primary. It is the basis for that day’s Plickers question, the lecture, and the exams. The second is supporting. Skim it for the activity.
+The schedule on the course website lists the exact chapters and sections for each day.
 
 ### Software
 
@@ -118,7 +118,7 @@ Attendance is recorded with Plickers at the beginning of each class.
 
 If you lose your Plicker card or forget to bring it to class, you will not be marked present for that day. If your card is lost, you can come to my office and I’ll print you another one, but I will not bring replacement Plicker cards to class for you. You can also [download a replacement Plicker card](https://assets.plickers.com/plickers-cards/PlickersCards_2up_LargeAnswers_1-40.pdf), but you will need to know your Plicker number.
 
-### Class participation (15%)
+### Class Participation (15%)
 
 - Example of the day (on your assigned date)
 - Five in-class peer critiques
@@ -128,12 +128,12 @@ If you lose your Plicker card or forget to bring it to class, you will not be ma
 - Zen Garden page
 - Python, Flask, and the starter repository running
 
-### Project deliverables (25%)
+### Project Deliverables (25%)
 
 Most project work is team work. If an assignment does not explicitly mention working in groups, assume it is to be completed individually. When working in groups, it is essential that all members provide equitable contributions.
 
 
-### Grading scale
+### Grading Scale
 
 This class uses the standard grading scale:
 
@@ -150,15 +150,15 @@ This class uses the standard grading scale:
 | D | 60% |
 | F | below 60% |
 
-### Pass/fail option
+### Pass/Fail Option
 
 Students are permitted to elect the equivalent of four courses (in addition to Senior Independent Study) graded S/NC out of 32 courses required for graduation.  The minimum equivalent grade to earn S in courses graded S/NC is C-.  First-Year Seminar in Critical Inquiry may not be graded S/NC. Transfer students are permitted to have one-eighth of the courses remaining to be taken at Wooster graded S/NC. Courses taken S/NC are not permitted in the major department/program, in the minor department/program, nor in courses exceeding the number in the major or minor unless specific exceptions to this regulation are stated by individual departments/programs.
 
-### Course drop
+### Course Drop
 
 See the [College registrar's page](https://inside.wooster.edu/registrar/deadlines/) for academic deadlines on course drop dates. Students may withdraw from one course, up to 1.25 credits, at any time through the 12th week of classes, as long as their total remaining credits are 3.0 or above. This may be done without documentation of extenuating circumstances. Note that because federal government guidelines define courses as ‘attempted’ after 6 weeks, if a student withdraws from a course after 6 weeks, it will be noted as a ‘W’ on their transcript. 
 
-## Course policies
+## Course Policies
 
 ### Attendance
 
@@ -184,7 +184,7 @@ Communication is the key to success. Contact me as soon as possible if you are s
 
 Your success in this class is important to me. We all need accommodations to learn effectively. If there are aspects of this course that prevent you from learning or exclude you, please let me know as soon as possible. You do not need to share specifics, but we can work together to develop strategies to meet both your needs and the requirements of the course, and to identify specific resources that may assist you.
 
-### Names and pronouns
+### Names and Pronouns
 
 All people have the right to be addressed and referred to in accordance with their personal identity. We include pronoun introductions to avoid gender-based assumptions and to ensure that the correct pronoun is used when referring to you. I will do my best to address and refer to all students by the names and pronouns shared in class, regardless of what is listed on the roster, and I support classmates doing so as well.
 
@@ -199,7 +199,7 @@ For this class to be effective, you must be an active learner. You are expected 
 Behavior that is discouraged includes but is not limited to disrespectful interactions such as yelling/cursing, intolerant language, tardiness, and misuse of technology for purposes unrelated to the class. Students who don't abide by my standards of classroom interaction and who engage in behaviors that disrupt and distract in the learning environment will be subject to the procedures laid out in Scot's Key.
 
 
-#### AI Use Policy: you design, AI may help you build
+#### AI Use Policy: You Design, AI May Help You Build
 
 This is the course’s AI policy under the College’s academic integrity guidelines. Unless instructions for a specific activity or assignment explicitly say otherwise, the following rules apply.
 
@@ -218,7 +218,7 @@ Never put interview notes, test recordings, or anything that could identify a pa
 
 AI is not permitted on exams or individual assignments, including the Zen Garden page, which builds HTML, CSS, and accessibility skills.
 
-### Conflicts with academic responsibilities
+### Conflicts with Academic Responsibilities
 
 When conflicts arise between academic commitments and complementary programs (including athletic, cultural, educational, and volunteer activities), students, faculty, staff, and administrators all share the responsibility of minimizing and resolving them. The College expects students to give the highest priority to their academic responsibilities. As a student you have the responsibility to inform me of potential conflicts as soon as you are aware of them, and to discuss and work with me to identify alternative ways to fulfill your academic commitments without sacrificing the academic integrity and rigor of the course.
 
@@ -255,6 +255,6 @@ If you or a friend is in crisis, please call Campus Safety at (330) 287-3333 or 
 * For safety concerns: Campus Safety (330) 263-2590 or [cow-security@wooster.edu](mailto:cow-security@wooster.edu), [Campus Safety website](https://inside.wooster.edu/safety/). In the case of an emergency, call: (330) 287-3333
 
 
-## We’re all human
+## We’re All Human
 
 Let’s all practice empathy, kindness, and understanding, toward each other and ourselves. Although every effort has been made to make this syllabus as complete as possible, changes may occur regarding the course schedule, grading, assignments, and office hours. I reserve the right to change this syllabus and other course resources if necessary. Any changes will be communicated promptly.
