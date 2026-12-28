@@ -1,0 +1,30 @@
+<aside class="layout__aside">
+  {% assign ins = site.data.course.instructor %}
+  <section class="panel">
+    <h2>Instructor</h2>
+    <div class="panel__stack">
+      <span class="strong">{{ ins.name }}</span>
+      {% if ins.office %}<span class="muted">{{ ins.office }}</span>{% endif %}
+      {% if ins.email %}<a href="mailto:{{ ins.email }}">{{ ins.email }}</a>{% endif %}
+    </div>
+    {% if ins.office_hours or ins.booking_url and ins.booking_url != "" %}
+    <div class="panel__stack panel__divider">
+      <span class="strong">Office Hours</span>
+      {% if ins.office_hours %}<span class="muted">{{ ins.office_hours }}</span>{% endif %}
+      {% if ins.booking_url and ins.booking_url != "" %}<a href="{{ ins.booking_url }}">Book an Appointment</a>{% endif %}
+    </div>
+    {% endif %}
+  </section>
+
+  {% if site.data.course.quick_links.size > 0 %}
+  <section class="panel">
+    <h2>Quick links</h2>
+    <ul class="links">
+      {% for link in site.data.course.quick_links %}
+      {% assign first_char = link.url | slice: 0 %}
+      <li><a href="{% if first_char == '/' %}{{ link.url | relative_url }}{% else %}{{ link.url }}{% endif %}">{{ link.title }}</a></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+</aside>

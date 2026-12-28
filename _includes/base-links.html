@@ -1,0 +1,23 @@
+{%- comment -%}
+  Adds site.baseurl to links that start with "/" (href="/..." and src="/..."),
+  so content can link to "/files/x.pdf" and still work when the site lives in
+  a subfolder. Links already carrying the baseurl are not doubled, and
+  protocol-relative links ("//host/...") are left alone.
+  Usage: {% include base-links.html html=content %}
+{%- endcomment -%}
+{%- assign b = site.baseurl | default: "" -%}
+{%- if b == "" -%}
+{{- include.html -}}
+{%- else -%}
+{%- assign out = include.html -%}
+{%- assign attrs = "href,src" | split: "," -%}
+{%- for attr in attrs -%}
+  {%- assign plain = attr | append: '="/' -%}
+  {%- assign based = attr | append: '="' | append: b | append: '/' -%}
+  {%- assign doubled = attr | append: '="' | append: b | append: b | append: '/' -%}
+  {%- assign proto = attr | append: '="' | append: b | append: '//' -%}
+  {%- assign proto_fixed = attr | append: '="//' -%}
+  {%- assign out = out | replace: plain, based | replace: doubled, based | replace: proto, proto_fixed -%}
+{%- endfor -%}
+{{- out -}}
+{%- endif -%}

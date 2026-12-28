@@ -1,0 +1,54 @@
+# ---------------------------------------------------------------
+# COURSE INFO — everything about the course and this semester.
+# Edits here show up live in `./site serve` (no restart needed).
+# The schedule lives in schedule.yml; site/hosting settings in _config.yml.
+# ---------------------------------------------------------------
+
+title: User Interface Design
+code: CSCI 32000
+term: Spring 2027
+meeting: "MWF 3:00-3:50 PM"
+room: "Taylor Hall 200"
+department_line: Department of Computer Science · The College of Wooster
+prereqs: "C or better in CSCI 12000"
+
+# One-line announcement shown above the schedule. Leave empty ("") to hide.
+announcement: ""
+
+# Required texts. Optional url: makes the title a link. title and detail accept
+# Markdown, e.g. detail: "Free on [O'Reilly Learning](https://...)".
+required_texts:
+  - title: "The Design of Everyday Things (DOET)"
+    detail: "Don Norman · 2nd edition<br>Bookstore or <a href='https://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654/135-3846817-4417333?pd_rd_w=mSikC&content-id=amzn1.sym.4c8c52db-06f8-4e42-8e56-912796f2ea6c&pf_rd_p=4c8c52db-06f8-4e42-8e56-912796f2ea6c&pf_rd_r=QGK95ZG0MM08S259ECJJ&pd_rd_wg=EWDik&pd_rd_r=e05bf94d-74ac-454e-ad6b-010a1a6cab26&pd_rd_i=0465050654&psc=1' target='_blank' rel='noopener noreferrer'>Buy Online</a>"
+  - title: "Designing with the Mind in Mind (DWTMIM)"
+    detail: "Jeff Johnson · 2nd edition<br><a href='https://go.oreilly.com/college-of-wooster' target='_blank' rel='noopener noreferrer'>Online</a>"
+  - title: "Laws of UX (LoUX)"
+    detail: "Jon Yablonski · 2nd edition<br><a href='https://go.oreilly.com/college-of-wooster' target='_blank' rel='noopener noreferrer'>Online</a>"
+  - title: "Hello Web Design (HWD)"
+    detail: "Tracy Osborn<br><a href='https://go.oreilly.com/college-of-wooster' target='_blank' rel='noopener noreferrer'>Online</a>"
+  - title: "Don't Make Me Think (DMMT)"
+    detail: "Steve Krug · 4th edition<br><a href='https://go.oreilly.com/college-of-wooster' target='_blank' rel='noopener noreferrer'>Online</a>"
+  - title: "Accessibility for Everyone (A4E)"
+    detail: "Laura Kalbag<br><a href='https://accessibilityforeveryone.site/' target='_blank' rel='noopener noreferrer'>Online</a>"
+  - title: "Deceptive Patterns (DPAT)"
+    detail: "Harry Brignull<br><a href='https://deceptive.design/book/contents/get-started/' target='_blank' rel='noopener noreferrer'>Online</a>"
+  - title: "Nielsen Norman Group: Ten Usability Heuristics (NNH)"
+    detail: "<a href='https://www.nngroup.com/articles/ten-usability-heuristics/' target='_blank' rel='noopener noreferrer'>Online</a>"
+
+instructor:
+  name: "Drew Guarnera"
+  office: "Taylor Hall 313"
+  email: "dguarnera@wooster.edu"
+  # office_hours: "Mon 1–2 PM · Thu 10–11 AM"   # optional fixed times; omit to show only the booking link
+  booking_url: "https://bookings.cloud.microsoft/book/ProfDrewGuarnera@live.wooster.edu/?ismsaljsauthenabled"   # remove or leave empty to hide "Book a slot"
+
+# Sidebar links. Start links to this site's own pages with "/".
+quick_links:
+  - title: Syllabus & Policies
+    url: /syllabus/
+  - title: Figma Team Workspace
+    url: "#"
+  - title: Moodle
+    url: https://moodle.wooster.edu/
+  - title: Plicker Cards
+    url: https://assets.plickers.com/plickers-cards/PlickersCards_2up_LargeAnswers_1-40.pdf

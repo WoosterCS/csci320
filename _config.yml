@@ -1,0 +1,51 @@
+# ---------------------------------------------------------------
+# Site settings — set once per course, then rarely touched.
+# Course info (title, term, announcement, texts, instructor, links) is in
+# _data/course.yml; the schedule is in _data/schedule.yml.
+# Restart `./site serve` after editing this file (Jekyll only reads it at startup).
+# ---------------------------------------------------------------
+
+# Where the site lives. baseurl = the folder path after the domain
+# (leading slash, no trailing slash); use "" if it's at the domain root.
+# In Markdown/YAML, write links to the site's own files starting with "/"
+# (e.g. /files/x.pdf); the baseurl is added automatically. Link to anything
+# outside this site with a full https:// URL.
+url: "https://woostercs.github.io"
+baseurl: "/csci320"
+
+# Top navigation, in the order students reach for it.
+# On narrow screens it collapses into a "Menu" button.
+nav:
+  - title: Home
+    url: /
+  - title: Resources
+    url: /resources/
+  - title: Bookings
+    url: https://bookings.cloud.microsoft/book/ProfDrewGuarnera@live.wooster.edu/?ismsaljsauthenabled
+  - title: Moodle
+    url: https://moodle.wooster.edu/
+
+# ---------------------------------------------------------------
+# Build settings — no remote theme, so the site builds offline.
+# ---------------------------------------------------------------
+markdown: kramdown
+kramdown:
+  toc_levels: "2"   # {:toc} lists (e.g. the syllabus) show only ## headings
+sass:
+  style: compressed
+# Pages in assignments/ need only a title: assignments/x.md is served at /assignments/x/.
+defaults:
+  - scope:
+      path: assignments
+      type: pages
+    values:
+      layout: page
+      permalink: /assignments/:basename/
+exclude:
+  - README.md
+  - CLAUDE.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .github
+  - site

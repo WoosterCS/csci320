@@ -1,0 +1,390 @@
+# ---------------------------------------------------------------
+# COURSE SCHEDULE — the homepage is built entirely from this file.
+#
+# Structure: a list of weeks. Each week has a title and a list of days.
+# Week numbers are added automatically (break weeks are skipped).
+#
+# DAY FIELDS (all optional except date):
+#   date:      YYYY-MM-DD
+#   no_class:  reason text — shows the day greyed out (e.g. "MLK Day")
+#   content:   one line of text, OR a list of items. Each item is either
+#              plain text or a title with an optional note:
+#                - title: "**Guest speaker**"     # Markdown allowed; bold sparingly
+#                  note: "[Slides](/files/x.pdf)" # smaller grey, indented
+#   assigned:  work handed out that day (shown with a green "Out" tag)
+#                - "Reflection 2"                 # plain text
+#                - "[Project 1](/assignments/project-1/)"   # linked
+#   due:       what must be done by that day
+#                - read: "Ch. 3"                  # blue "Read" tag (Markdown ok)
+#                - "[Project 1](/assignments/project-1/)"   # amber "Submit" tag, shown bold
+#                - title: "Project 2"             # title: is needed only to add a time
+#                  time: "11:59 pm"               # optional; omit for "start of class"
+#
+# LINKS: use Markdown links, and keep the quotes around the whole line.
+#   Assignment page:  /assignments/project-1/  (from assignments/project-1.md;
+#                     copy assignments/_template.md to start one)
+#   Other file:       /files/x.pdf
+#   Another website:  the full https:// address
+#
+# BREAK WEEK:
+#   - break: Spring break
+#     dates: "Mar 9–13"
+#
+# The "This week" tag and the "Next class" highlight are set automatically
+# in the browser from today's date — no rebuild needed.
+# ---------------------------------------------------------------
+#
+# Spring 2027 (Semester II) dates from wooster.edu/academics/calendar:
+#   classes begin Wed Jan 13 · MLK Day Mon Jan 18 · spring break after
+#   Fri Mar 12 (4 pm) · classes resume Mon Mar 29 · I.S. Symposium Fri Apr 30
+#   classes end Tue May 4 · reading day Wed May 5 · exams Thu May 6–Tue May 11
+# ---------------------------------------------------------------
+
+- title: ""
+  days:
+    - date: 2027-01-13   # Wed
+      content:
+        - title: "Welcome"
+          note: "Syllabus, Plickers Card, and Course Overview"
+      assigned:
+        - "[Team Composition](assignments/01-team-composition)"
+    - date: 2027-01-15   # Fri
+      content:
+        - title: "User Inyerface"
+          note: "Bring your laptop. Please don't look it up ahead of time."
+        - "Example of the day sign-ups"
+      assigned:
+        - "Inyerface reflection"
+
+- title: ""
+  days:
+    - date: 2027-01-18   # Mon
+      no_class: MLK Day
+    - date: 2027-01-20   # Wed
+      content:
+        - title: "How everyday things communicate"
+          note: "Scavenger hunt around the building. Bring your phone for photos."
+        - "Example of the day"
+      due:
+        - read: "DOET Ch 1, The Psychopathology of Everyday Things"
+        - title: "Inyerface reflection"
+        - title: "Team preference survey"
+    - date: 2027-01-22   # Fri
+      content:
+        - title: "How people act, and where it goes wrong"
+          note: "Partner walkthrough of an unfamiliar interface"
+        - "Example of the day"
+        - "**Teams announced**"
+      assigned:
+        - "Course setup (GitHub)"
+        - "Team contract"
+      due:
+        - read: "DOET Ch 2, The Psychology of Everyday Actions"
+
+- title: ""
+  days:
+    - date: 2027-01-25   # Mon
+      content:
+        - title: "Knowledge in the head and in the world"
+          note: "Draw it from memory, then redesign it"
+        - "Example of the day"
+      due:
+        - read: "DOET Ch 3, Knowledge in the Head and in the World"
+        - title: "Course setup (GitHub)"
+    - date: 2027-01-27   # Wed
+      content:
+        - title: "Constraints and conventions"
+          note: "Constraints exercise"
+        - "Example of the day"
+      assigned:
+        - "Project proposal"
+      due:
+        - read: "DOET Ch 4, Knowing What to Do: Constraints, Discoverability, and Feedback"
+        - title: "Team contract"
+    - date: 2027-01-29   # Fri
+      content:
+        - title: "Designing for error"
+          note: "Teams redesign part of User Inyerface"
+        - "Example of the day"
+      due:
+        - read: "DOET Ch 5, Human Error? No, Bad Design"
+
+
+- title: ""
+  days:
+    - date: 2027-02-01   # Mon
+      content:
+        - title: "Solving the right problem"
+          note: "Double-diamond mini sprint on a campus problem"
+      due:
+        - read: "DOET Ch 6, Design Thinking"
+        - title: "Project proposal (problem and users)"
+    - date: 2027-02-03   # Wed
+      content:
+        - title: "Needfinding"
+          note: "Mock interviews in pairs, then each team drafts its interview protocol"
+      assigned:
+        - "Interview notes"
+        - "Research deliverable and presentation"
+      due:
+        - read: "NN/g, [User Interviews 101](https://www.nngroup.com/articles/user-interviews/) and [Why User Interviews Fail](https://www.nngroup.com/articles/why-user-interviews-fail/)"
+    - date: 2027-02-05   # Fri
+      content:
+        - title: "Conventions users expect"
+          note: "Competitive analysis of three products in your team's space"
+        - "Example of the day"
+      due:
+        - read: "LoUX Ch 1, Jakob's Law"
+
+- title: ""
+  days:
+    - date: 2027-02-08   # Mon
+      content:
+        - title: "Synthesis"
+          note: "Affinity diagram of your interview notes, then draft personas and a journey map"
+      due:
+        - read: "NN/g, [Affinity Diagramming](https://www.nngroup.com/articles/affinity-diagram/) and [Journey Mapping 101](https://www.nngroup.com/articles/journey-mapping-101/)"
+        - title: "Interview notes"
+    - date: 2027-02-10   # Wed
+      content:
+        - title: "Requirements and user stories"
+          note: "Turn personas and journey maps into user stories, then critique each other's for testability"
+      due:
+        - read: "[Course guide to user stories](#) and NN/g, [Mapping User Stories in Agile](https://www.nngroup.com/articles/user-story-mapping/)"
+    - date: 2027-02-12   # Fri
+      content:
+        - title: "**Research presentations**"
+          note: "Each team presents its findings. Peer feedback form in class."
+      due:
+        - title: "Research deliverable and presentation: synthesis, competitive analysis, and draft user stories"
+
+- title: ""
+  days:
+    - date: 2027-02-15   # Mon
+      content:
+        - title: "Exam review"
+          note: "Write and swap exam-style questions, including a screenshot diagnosis"
+    - date: 2027-02-17   # Wed
+      content:
+        - title: "**Exam 1**"
+          note: "Individual exam"
+    - date: 2027-02-19   # Fri
+      content:
+        - title: "Sketching and ideation"
+          note: "Crazy 8s on your team's top user stories, dot-vote, then start paper prototypes"
+      assigned:
+        - "Paper prototypes and revised requirements"
+        - "Figma account with Education verification"
+      due:
+        - read: "Google Design Sprint Kit, [Crazy 8's](https://designsprintkit.withgoogle.com/methodology/phase3-sketch/crazy-8s)"
+
+- title: ""
+  days:
+    - date: 2027-02-22   # Mon
+      content:
+        - title: "Perception and grouping"
+          note: "Regroup a cluttered form, then apply it to your paper prototype. Watch dev video 1 before class."
+        - "Example of the day"
+      assigned:
+        - "Optional dev exercise 1"
+      due:
+        - read: "DWTMIM Ch 1-2"
+        - title: "Figma account with Education verification"
+    - date: 2027-02-24   # Wed
+      content:
+        - title: "Paper prototype review and Figma intro"
+          note: "Sticky-note gallery walk, then start the Figma tutorial"
+      assigned:
+        - "Figma prototype v1"
+      due:
+        - read: "DWTMIM Ch 3"
+        - title: "Paper prototypes and revised requirements"
+    - date: 2027-02-26   # Fri
+      content:
+        - title: "Color and disability"
+          note: "Contrast and color vision checks on your own prototype with DevTools. Dev video 3 is released today."
+        - "Example of the day"
+      due:
+        - read: "DWTMIM Ch 4 and [A4E Ch 2](https://accessibilityforeveryone.site/disabilities-and-impairments/)"
+
+- title: ""
+  days:
+    - date: 2027-03-01   # Mon
+      content:
+        - title: "Visual hierarchy"
+          note: "Critique each team's Figma frames. Watch dev video 2 before class."
+        - "Example of the day"
+      due:
+        - read: "HWD Ch 1-2.6, and LoUX Ch 7-8, Aesthetic-Usability Effect and von Restorff Effect"
+    - date: 2027-03-03   # Wed
+      content:
+        - title: "Choices, targets, and reading"
+          note: "Five-second tests, then redesign a navigation menu. Watch dev video 3 before class."
+        - "Example of the day"
+        - "Exam 2 study guide posted"
+      due:
+        - read: "DWTMIM Ch 5-6, and LoUX Ch 4, Hick's Law, and Ch 2, Fitts's Law"
+    - date: 2027-03-05   # Fri
+      content:
+        - title: "Usability testing"
+          note: "Live demo test with a volunteer, then teams draft test tasks for their own flows"
+      assigned:
+        - "Test tasks and script"
+      due:
+        - read: "DMMT Ch 11-12"
+
+- title: ""
+  days:
+    - date: 2027-03-08   # Mon
+      content:
+        - title: "Debriefing and heuristic evaluation"
+          note: "Teams evaluate another team's Figma prototype with severity ratings"
+      due:
+        - read: "DMMT Ch 13, and Nielsen's 10 usability heuristics"
+        - title: "Figma prototype v1"
+    - date: 2027-03-10   # Wed
+      content:
+        - title: "**Usability testing, round 1**"
+          note: "Round-robin testing of Figma prototypes in class"
+      assigned:
+        - "Round 1 findings, implementation plan, and revised Figma screens"
+      due:
+        - title: "Test tasks and script"
+    - date: 2027-03-12   # Fri
+      content:
+        - title: "**Exam 2**"
+          note: "Individual exam"
+
+- break: Spring break
+  dates: "Mar 15–26"
+
+- title: ""
+  days:
+    - date: 2027-03-29   # Mon
+      content:
+        - title: "Semantic HTML and accessibility"
+          note: "Mark up a plain page, install and run WAVE, then try it by keyboard and screen reader. Watch dev video 4 before class."
+      assigned:
+        - "Zen Garden page"
+        - "Python, Flask, and the starter repository running"
+      due:
+        - read: "[A4E Ch 5, Accessibility and HTML](https://accessibilityforeveryone.site/accessibility-and-html/)"
+    - date: 2027-03-31   # Wed
+      content:
+        - title: "CSS layout"
+          note: "Restyle the Zen Garden page with flexbox and grid to match a Figma frame"
+    - date: 2027-04-02   # Fri
+      content:
+        - title: "JavaScript and feedback"
+          note: "Add feedback and loading states to the Zen Garden page"
+      due:
+        - read: "LoUX Ch 10, Doherty Threshold"
+        - title: "Zen Garden page"
+        - title: "Python, Flask, and the starter repository running"
+
+- title: ""
+  days:
+    - date: 2027-04-05   # Mon
+      content:
+        - title: "Flask and scoping your build"
+          note: "Fork the starter and build your first real screen"
+      assigned:
+        - "Flow 1 complete"
+      due:
+        - read: "[Course guide to user stories](#), sections 6-7 (reread)"
+        - title: "Round 1 findings, implementation plan, and revised Figma screens"
+    - date: 2027-04-07   # Wed
+      content:
+        - title: "Tolerant input"
+          note: "Redesign your app's input handling and validation"
+        - "Example of the day"
+      due:
+        - read: "DWTMIM Ch 7-8, and LoUX Ch 5, Postel's Law, and Ch 9, Tesler's Law"
+    - date: 2027-04-09   # Fri
+      content:
+        - title: "Deceptive patterns"
+          note: "Classify real examples by type, audit your own project, and revisit User Inyerface"
+        - "Example of the day"
+      due:
+        - read: "Deceptive Patterns: [Part I intro](https://deceptive.design/book/contents/part-1/), [Ch 13](https://deceptive.design/book/contents/chapter-13/), and four pattern types, [Ch 14](https://deceptive.design/book/contents/chapter-14/), [Ch 16](https://deceptive.design/book/contents/chapter-16/), [Ch 19](https://deceptive.design/book/contents/chapter-19/), and [Ch 20](https://deceptive.design/book/contents/chapter-20/). DMMT Ch 15 is optional."
+
+- title: ""
+  days:
+    - date: 2027-04-12   # Mon
+      content:
+        - title: "Endings and designer responsibility"
+          note: "Map the emotional arc of your app's main task, then studio time"
+        - "Example of the day"
+      due:
+        - read: "LoUX Ch 6, Peak-End Rule, and Ch 12, With Power Comes Responsibility. DWTMIM Ch 9-10 are optional."
+    - date: 2027-04-14   # Wed
+      content:
+        - title: "Exam review"
+          note: "Exam 3 covers Mar 29 to Apr 14 only. Remaining time is studio work."
+    - date: 2027-04-16   # Fri
+      content:
+        - title: "**Exam 3**"
+          note: "Individual exam"
+
+- title: ""
+  days:
+    - date: 2027-04-19   # Mon
+      content:
+        - title: "Studio build day"
+          note: "Each team gives a status update"
+    - date: 2027-04-21   # Wed
+      content:
+        - title: "**Usability testing, round 2**"
+          note: "Round-robin testing of your app, plus the accessibility matrix for flow 1"
+      assigned:
+        - "Usability study report"
+      due:
+        - read: "[A4E Ch 6](https://accessibilityforeveryone.site/evaluating-and-testing/), selected sections: Heuristics and Analysis, Validators and Checkers, Testing Keyboard Navigation, and Using a testing matrix"
+        - title: "Flow 1 complete (flow 2 too, if it runs)"
+    - date: 2027-04-23   # Fri
+      content:
+        - title: "Prioritizing fixes"
+          note: "Studio crit: present round 2 findings on a severity-vs-effort grid and commit to fixes"
+      assigned:
+        - "Final application and final presentation"
+
+- title: ""
+  days:
+    - date: 2027-04-26   # Mon
+      content:
+        - title: "AI and UX"
+          note: "Prompt Copilot Chat to design one of your flows, then critique it against your own design"
+      due:
+        - read: "DMMT Ch 16, selected sections: \"How is AI going to change things for users?\" through \"What about synthetic participants?\""
+        - title: "Usability study report"
+    - date: 2027-04-28   # Wed
+      content:
+        - title: "Work day"
+          note: "Each team gives a status update"
+    - date: 2027-04-30   # Fri
+      no_class: I.S. Symposium
+
+- title: ""
+  days:
+    - date: 2027-05-03   # Mon
+      content:
+        - title: "Course wrap-up"
+          note: "Portfolio case study workshop, then course evaluations"
+      assigned:
+        - "Individual report"
+    - date: 2027-05-05   # Wed
+      no_class: Reading day
+    - date: 2027-05-07   # Fri
+      no_class: Final exams
+
+# Final presentations happen in our final exam slot (May 7, 10, or 11).
+# Once the registrar posts it, replace that day's no_class with content,
+# for example: title "**Final presentations**", and due the final
+# application (time: "before the slot") and the individual report
+# (time: "end of the slot").
+- title: "Final exams"
+  days:
+    - date: 2027-05-10   # Mon
+      no_class: Final exams
+    - date: 2027-05-11   # Tue
+      no_class: Final exams

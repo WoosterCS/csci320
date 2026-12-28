@@ -1,0 +1,24 @@
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <span class="brand__code">{{ site.data.course.code }}</span>
+      <span class="brand__term">{{ site.data.course.term }}</span>
+    </a>
+    {%- comment -%}
+      On narrow screens nav.js collapses the links behind this button. Without
+      JavaScript the button stays hidden and the links simply wrap.
+    {%- endcomment -%}
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="nav-toggle__bars" d="M4 6h16M4 12h16M4 18h16"/><path class="nav-toggle__x" d="M6 6l12 12M18 6L6 18"/></svg>
+      Menu
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul>
+        {%- for item in site.nav %}
+        {%- assign first_char = item.url | slice: 0 %}
+        <li><a href="{% if first_char == '/' %}{{ item.url | relative_url }}{% else %}{{ item.url }}{% endif %}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+  </div>
+</header>

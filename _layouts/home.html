@@ -1,0 +1,53 @@
+---
+layout: default
+---
+<section class="intro">
+  <h1>{{ site.data.course.title }}</h1>
+  <p class="intro__meta">{{ site.data.course.meeting }} · {{ site.data.course.room }}</p>
+</section>
+
+{% if site.data.course.announcement and site.data.course.announcement != "" %}
+<section class="announcement" aria-label="Announcement">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-8v18L3 13z"/><path d="M7 12v6a2 2 0 0 0 4 0v-4"/></svg>
+  <p>{{ site.data.course.announcement | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+</section>
+{% endif %}
+
+{% if site.data.course.required_texts.size > 0 %}
+{%- comment -%}
+  A <details> so phones can collapse the list: open by default (and always open on
+  large screens); the script below closes it on narrow or short screens (phones in
+  either orientation). The media query matches
+  the .texts rules in main.scss.
+{%- endcomment -%}
+<details class="texts" id="required-texts" open>
+  <summary class="texts__summary"><h2 class="eyebrow">Required texts</h2><span class="texts__count">{{ site.data.course.required_texts.size }}</span></summary>
+  <div class="texts__grid">
+    {% for book in site.data.course.required_texts %}
+    <div class="card card--book">
+      <span class="card__title">{% if book.url %}<a href="{{ book.url }}">{% include md-inline.html text=book.title %}</a>{% else %}{% include md-inline.html text=book.title %}{% endif %}</span>
+      {% if book.detail %}<span class="card__detail">{% include md-inline.html text=book.detail %}</span>{% endif %}
+    </div>
+    {% endfor %}
+  </div>
+</details>
+<script>
+  (function () {
+    var box = document.querySelector("details.texts");
+    var narrow = window.matchMedia("(max-width: 700px), (max-height: 500px)");
+    var summary = box.querySelector("summary");
+    function sync() {
+      box.open = !narrow.matches;
+      summary.tabIndex = narrow.matches ? 0 : -1;  // not a toggle on wide screens
+    }
+    // Wide screens: the list always stays open (a screen reader can still "click" the summary).
+    summary.addEventListener("click", function (e) { if (!narrow.matches) e.preventDefault(); });
+    sync();
+    narrow.addEventListener("change", sync);
+  })();
+</script>
+{% endif %}
+
+{{ content }}
+
+{% include schedule.html %}

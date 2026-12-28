@@ -1,0 +1,121 @@
+{%- comment -%}
+  Builds the schedule from _data/schedule.yml.
+  Type checks use `| jsonify | slice: 0` → "[" list, "{" object, '"' text.
+  When the table doesn't fit, main.scss stacks each day into a block. The explicit
+  role="…" attributes keep it a table for screen readers then, and the .cell-label
+  headings show only in that layout (aria-hidden: the column headers already say it).
+{%- endcomment -%}
+<section class="schedule">
+  <div class="schedule__head">
+    <h2>Schedule</h2>
+    <a class="jump" href="#week-1" hidden>Jump to this week</a>
+  </div>
+
+  {% assign weeknum = 0 %}
+  {% for week in site.data.schedule %}
+  {% if week.break %}
+  <div class="week week--break">
+    <h3>{{ week.break }}</h3>
+    {% if week.dates %}<span class="week__dates">{{ week.dates }}</span>{% endif %}
+  </div>
+  {% else %}
+  {% assign weeknum = weeknum | plus: 1 %}
+  {% assign first = week.days | first %}
+  {% assign last = week.days | last %}
+  {% assign m1 = first.date | date: "%m" %}
+  {% assign m2 = last.date | date: "%m" %}
+  <div class="week" data-start="{{ first.date | date: '%Y-%m-%d' }}" data-end="{{ last.date | date: '%Y-%m-%d' }}">
+    <div class="week__head">
+      <h3 id="week-{{ weeknum }}"><span class="week__num">Week {% if weeknum < 10 %}0{% endif %}{{ weeknum }}</span>{% if week.title and week.title != "" %} · {{ week.title }}{% endif %}</h3>
+      <span class="week__dates">{{ first.date | date: "%b %-d" }}–{% if m1 == m2 %}{{ last.date | date: "%-d" }}{% else %}{{ last.date | date: "%b %-d" }}{% endif %}</span>
+      <span class="tag tag--now" hidden>This week</span>
+    </div>
+    <div class="table-wrap" role="region" aria-labelledby="week-{{ weeknum }}">
+      <table class="sched" role="table">
+        <thead role="rowgroup">
+          <tr role="row">
+            <th scope="col" role="columnheader" class="col-date">Date</th>
+            <th scope="col" role="columnheader" class="col-content">Content</th>
+            <th scope="col" role="columnheader" class="col-assigned">Assigned</th>
+            <th scope="col" role="columnheader" class="col-due">Due</th>
+          </tr>
+        </thead>
+        <tbody role="rowgroup">
+          {% for day in week.days %}
+          <tr role="row" data-date="{{ day.date | date: '%Y-%m-%d' }}"{% if day.no_class %} data-noclass{% endif %}>
+            <th scope="row" role="rowheader">{{ day.date | date: "%a %-m/%-d" }}</th>
+
+            <td role="cell">
+              {% if day.no_class %}
+              <span class="no-class">No class — {{ day.no_class }}</span>
+              {% elsif day.content %}
+              {% assign ck = day.content | jsonify | slice: 0 %}
+              <div class="items">
+                {% if ck == "[" %}
+                  {% for item in day.content %}
+                  {% assign ik = item | jsonify | slice: 0 %}
+                  <div class="item">
+                    {% if ik == "{" %}
+                      {% include md-inline.html text=item.title %}
+                      {% if item.note %}<div class="item__note">{% include md-inline.html text=item.note %}</div>{% endif %}
+                    {% else %}
+                      {% include md-inline.html text=item %}
+                    {% endif %}
+                  </div>
+                  {% endfor %}
+                {% else %}
+                  <div class="item">{% include md-inline.html text=day.content %}</div>
+                {% endif %}
+              </div>
+              {% endif %}
+            </td>
+
+            <td role="cell">
+              {% if day.assigned.size > 0 %}<span class="cell-label" aria-hidden="true">Assigned</span>{% endif %}
+              {% for a in day.assigned %}
+              {% assign ak = a | jsonify | slice: 0 %}
+              <div class="line">
+                <span class="tag tag--out">Out</span>
+                <div class="line__body">
+                {% if ak == "{" %}
+                  {% if a.url %}<a href="{{ a.url }}">{% include md-inline.html text=a.title %}</a>{% else %}{% include md-inline.html text=a.title %}{% endif %}
+                {% else %}
+                  {% include md-inline.html text=a %}
+                {% endif %}
+                </div>
+              </div>
+              {% endfor %}
+            </td>
+
+            <td role="cell">
+              {% if day.due.size > 0 %}<span class="cell-label" aria-hidden="true">Due</span>{% endif %}
+              {% for d in day.due %}
+              {% assign dk = d | jsonify | slice: 0 %}
+              <div class="line">
+                {% if dk == "{" and d.read %}
+                <span class="tag tag--read">Read</span>
+                {% else %}
+                <span class="tag tag--submit">Submit</span>
+                {% endif %}
+                <div class="line__body">
+                {% if dk == "{" and d.read %}
+                  {% include md-inline.html text=d.read %}
+                {% elsif dk == "{" %}
+                  <span class="due">{% if d.url %}<a href="{{ d.url }}">{% include md-inline.html text=d.title %}</a>{% else %}{% include md-inline.html text=d.title %}{% endif %}</span>
+                  {% if d.time %}<span class="due__time">· {{ d.time }}</span>{% endif %}
+                {% else %}
+                  <span class="due">{% include md-inline.html text=d %}</span>
+                {% endif %}
+                </div>
+              </div>
+              {% endfor %}
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+  {% endif %}
+  {% endfor %}
+</section>
