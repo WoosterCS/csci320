@@ -48,14 +48,17 @@
           note: "Syllabus, Plickers Card, and Course Overview"
       assigned:
         - "[Team Composition](assignments/01-team-composition)"
+        - "[Example of the Day Sign-ups](assignments/03-eotd)"
     
     - date: 2027-01-15   # Fri
       content:
         - title: "[Interface Experiment](assignments/02-interface-experiment)"
-          note: "Bring your laptop."
+          note: "Make sure you have your laptop charged and ready."
       assigned:
         - "[Interface Experiment Reflection](assignments/02-interface-experiment)"
+      due:
         - "[Example of the Day Sign-ups](assignments/03-eotd)"
+        
 
 - title: ""
   days:
@@ -64,23 +67,22 @@
     
     - date: 2027-01-20   # Wed
       content:
-        - title: "Identifying Design Language Activity"
+        - title: "[Campus Design Speedrun](assignments/04-design-speedrun)"
           note: "Bring your phone for photos."
         - "Example of the Day"
       due:
         - read: "DOET Ch 1, The Psychopathology of Everyday Things"
-        - title: "Interface Experiment Reflection"
-        - title: "Team preference survey"
+        - title: "[Interface Experiment Reflection](assignments/02-interface-experiment)"
+        - title: "[Team Composition](assignments/01-team-composition)"
     
     - date: 2027-01-22   # Fri
       content:
-        - title: "How people act, and where it goes wrong"
-          note: "Partner walkthrough of an unfamiliar interface"
+        - title: "[The Seven Stages Experiment](assignments/05-stages-and-gulfs)"
         - "Example of the day"
         - "**Teams announced**"
       assigned:
-        - "Course setup (GitHub)"
-        - "Team contract"
+        - "[Course setup (GitHub)](assignments/06-github)"
+        - "[Team Agreement](assignments/07-team-agreement)"
       due:
         - read: "DOET Ch 2, The Psychology of Everyday Actions"
 
@@ -88,12 +90,12 @@
   days:
     - date: 2027-01-25   # Mon
       content:
-        - title: "Knowledge in the head and in the world"
+        - title: "Knowledge in the Head and in the World"
           note: "Draw it from memory, then redesign it"
         - "Example of the day"
       due:
         - read: "DOET Ch 3, Knowledge in the Head and in the World"
-        - title: "Course setup (GitHub)"
+        - title: "[Course setup (GitHub)](assignments/06-github)"
     - date: 2027-01-27   # Wed
       content:
         - title: "Constraints and conventions"
@@ -103,7 +105,7 @@
         - "Project proposal"
       due:
         - read: "DOET Ch 4, Knowing What to Do: Constraints, Discoverability, and Feedback"
-        - title: "Team contract"
+        - title: "[Team Agreement](assignments/07-team-agreement)"
     - date: 2027-01-29   # Fri
       content:
         - title: "Designing for error"
