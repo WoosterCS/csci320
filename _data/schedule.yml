@@ -185,7 +185,7 @@
         - title: "Sketching and Ideation"
           note: "Crazy 8s on your team's top user stories, dot-vote, then start paper prototypes"
       assigned:
-        - "Paper prototypes and revised requirements"
+        - "Paper prototypes and revised user stories"
         - "Figma account with Education verification"
       due:
         - read: "Google Design Sprint Kit, [Crazy 8's](https://designsprintkit.withgoogle.com/methodology/phase3-sketch/crazy-8s)"
