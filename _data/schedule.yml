@@ -90,15 +90,15 @@
   days:
     - date: 2027-01-25   # Mon
       content:
-        - title: "Knowledge in the Head and in the World"
-          note: "Draw it from memory, then redesign it"
+        - title: "[Knowledge in the World Redesign](assignments/08-knowledge-in-the-world)"
         - "Example of the day"
       due:
         - read: "DOET Ch 3, Knowledge in the Head and in the World"
         - title: "[Course setup (GitHub)](assignments/06-github)"
+    
     - date: 2027-01-27   # Wed
       content:
-        - title: "Constraints and conventions"
+        - title: "Constraints"
           note: "Constraints exercise"
         - "Example of the day"
       assigned:
@@ -106,9 +106,10 @@
       due:
         - read: "DOET Ch 4, Knowing What to Do: Constraints, Discoverability, and Feedback"
         - title: "[Team Agreement](assignments/07-team-agreement)"
+    
     - date: 2027-01-29   # Fri
       content:
-        - title: "Designing for error"
+        - title: "Designing for Error"
           note: "Teams redesign part of User Inyerface"
         - "Example of the day"
       due:
@@ -119,11 +120,12 @@
   days:
     - date: 2027-02-01   # Mon
       content:
-        - title: "Solving the right problem"
+        - title: "Solving the Right Problem"
           note: "Double-diamond mini sprint on a campus problem"
       due:
         - read: "DOET Ch 6, Design Thinking"
         - title: "Project proposal (problem and users)"
+    
     - date: 2027-02-03   # Wed
       content:
         - title: "Needfinding"
@@ -133,9 +135,10 @@
         - "Research deliverable and presentation"
       due:
         - read: "NN/g, [User Interviews 101](https://www.nngroup.com/articles/user-interviews/) and [Why User Interviews Fail](https://www.nngroup.com/articles/why-user-interviews-fail/)"
+    
     - date: 2027-02-05   # Fri
       content:
-        - title: "Conventions users expect"
+        - title: "Conventions Users Expect"
           note: "Competitive analysis of three products in your team's space"
         - "Example of the day"
       due:
@@ -150,12 +153,14 @@
       due:
         - read: "NN/g, [Affinity Diagramming](https://www.nngroup.com/articles/affinity-diagram/) and [Journey Mapping 101](https://www.nngroup.com/articles/journey-mapping-101/)"
         - title: "Interview notes"
+    
     - date: 2027-02-10   # Wed
       content:
-        - title: "Requirements and user stories"
+        - title: "Requirements and User Stories"
           note: "Turn personas and journey maps into user stories, then critique each other's for testability"
       due:
         - read: "[Course guide to user stories](#) and NN/g, [Mapping User Stories in Agile](https://www.nngroup.com/articles/user-story-mapping/)"
+    
     - date: 2027-02-12   # Fri
       content:
         - title: "**Research presentations**"
@@ -167,15 +172,17 @@
   days:
     - date: 2027-02-15   # Mon
       content:
-        - title: "Exam review"
+        - title: "Exam Review"
           note: "Write and swap exam-style questions, including a screenshot diagnosis"
+    
     - date: 2027-02-17   # Wed
       content:
         - title: "**Exam 1**"
           note: "Individual exam"
+    
     - date: 2027-02-19   # Fri
       content:
-        - title: "Sketching and ideation"
+        - title: "Sketching and Ideation"
           note: "Crazy 8s on your team's top user stories, dot-vote, then start paper prototypes"
       assigned:
         - "Paper prototypes and revised requirements"
@@ -187,7 +194,7 @@
   days:
     - date: 2027-02-22   # Mon
       content:
-        - title: "Perception and grouping"
+        - title: "Perception and Grouping"
           note: "Regroup a cluttered form, then apply it to your paper prototype. Watch dev video 1 before class."
         - "Example of the day"
       assigned:
@@ -195,6 +202,7 @@
       due:
         - read: "DWTMIM Ch 1-2"
         - title: "Figma account with Education verification"
+    
     - date: 2027-02-24   # Wed
       content:
         - title: "Paper prototype review and Figma intro"
@@ -204,6 +212,7 @@
       due:
         - read: "DWTMIM Ch 3"
         - title: "Paper prototypes and revised requirements"
+    
     - date: 2027-02-26   # Fri
       content:
         - title: "Color and disability"
@@ -221,6 +230,7 @@
         - "Example of the day"
       due:
         - read: "HWD Ch 1-2.6, and LoUX Ch 7-8, Aesthetic-Usability Effect and von Restorff Effect"
+    
     - date: 2027-03-03   # Wed
       content:
         - title: "Choices, targets, and reading"
@@ -229,6 +239,7 @@
         - "Exam 2 study guide posted"
       due:
         - read: "DWTMIM Ch 5-6, and LoUX Ch 4, Hick's Law, and Ch 2, Fitts's Law"
+    
     - date: 2027-03-05   # Fri
       content:
         - title: "Usability testing"
@@ -247,6 +258,7 @@
       due:
         - read: "DMMT Ch 13, and Nielsen's 10 usability heuristics"
         - title: "Figma prototype v1"
+    
     - date: 2027-03-10   # Wed
       content:
         - title: "**Usability testing, round 1**"
@@ -255,6 +267,7 @@
         - "Round 1 findings, implementation plan, and revised Figma screens"
       due:
         - title: "Test tasks and script"
+    
     - date: 2027-03-12   # Fri
       content:
         - title: "**Exam 2**"
@@ -274,10 +287,12 @@
         - "Python, Flask, and the starter repository running"
       due:
         - read: "[A4E Ch 5, Accessibility and HTML](https://accessibilityforeveryone.site/accessibility-and-html/)"
+    
     - date: 2027-03-31   # Wed
       content:
         - title: "CSS layout"
           note: "Restyle the Zen Garden page with flexbox and grid to match a Figma frame"
+    
     - date: 2027-04-02   # Fri
       content:
         - title: "JavaScript and feedback"
@@ -298,6 +313,7 @@
       due:
         - read: "[Course guide to user stories](#), sections 6-7 (reread)"
         - title: "Round 1 findings, implementation plan, and revised Figma screens"
+    
     - date: 2027-04-07   # Wed
       content:
         - title: "Tolerant input"
@@ -305,6 +321,7 @@
         - "Example of the day"
       due:
         - read: "DWTMIM Ch 7-8, and LoUX Ch 5, Postel's Law, and Ch 9, Tesler's Law"
+    
     - date: 2027-04-09   # Fri
       content:
         - title: "Deceptive patterns"
@@ -322,10 +339,12 @@
         - "Example of the day"
       due:
         - read: "LoUX Ch 6, Peak-End Rule, and Ch 12, With Power Comes Responsibility. DWTMIM Ch 9-10 are optional."
+    
     - date: 2027-04-14   # Wed
       content:
         - title: "Exam review"
           note: "Exam 3 covers Mar 29 to Apr 14 only. Remaining time is studio work."
+    
     - date: 2027-04-16   # Fri
       content:
         - title: "**Exam 3**"
@@ -337,6 +356,7 @@
       content:
         - title: "Studio build day"
           note: "Each team gives a status update"
+    
     - date: 2027-04-21   # Wed
       content:
         - title: "**Usability testing, round 2**"
@@ -346,6 +366,7 @@
       due:
         - read: "[A4E Ch 6](https://accessibilityforeveryone.site/evaluating-and-testing/), selected sections: Heuristics and Analysis, Validators and Checkers, Testing Keyboard Navigation, and Using a testing matrix"
         - title: "Flow 1 complete (flow 2 too, if it runs)"
+    
     - date: 2027-04-23   # Fri
       content:
         - title: "Prioritizing fixes"
@@ -362,10 +383,12 @@
       due:
         - read: "DMMT Ch 16, selected sections: \"How is AI going to change things for users?\" through \"What about synthetic participants?\""
         - title: "Usability study report"
+    
     - date: 2027-04-28   # Wed
       content:
         - title: "Work day"
           note: "Each team gives a status update"
+    
     - date: 2027-04-30   # Fri
       no_class: I.S. Symposium
 
@@ -377,8 +400,10 @@
           note: "Portfolio case study workshop, then course evaluations"
       assigned:
         - "Individual report"
+    
     - date: 2027-05-05   # Wed
       no_class: Reading day
+    
     - date: 2027-05-07   # Fri
       no_class: Final exams
 

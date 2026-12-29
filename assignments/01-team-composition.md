@@ -14,7 +14,7 @@ For this assignment, you will use the shared [Microsoft Excel Sheet](https://liv
 
 You only need to update the sheet with your team's info. Nothing is uploaded to Moodle.
 
-## Grading
+## Grading (10 points)
 
 - Completion grade if your team is present in the sheet before the deadline.
 - If you do not add your team to the sheet or do so late, you do not receive credit for the assignment.

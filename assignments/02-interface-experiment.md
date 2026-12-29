@@ -19,7 +19,7 @@ You and a partner are tasked with attempting to complete a form submission on an
 
 Submit your reflection to Moodle before the deadline in Word format.
 
-## Grading - 10 pts
+## Grading (10 points)
 
 Reflection must:
 - be submitted on time

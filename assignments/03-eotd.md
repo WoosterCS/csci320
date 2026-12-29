@@ -27,7 +27,7 @@ It is not necessary to have slides for this presentation, you can simply show th
 
 Upload the required artifacts mentioned above to the Moodle assignment before the class when you are assigned to present.
 
-## Grading - 10 pts
+## Grading (10 points)
 
 Your submission must:
 * align with the concept presented for that class session
